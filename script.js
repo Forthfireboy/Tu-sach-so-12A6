@@ -5,16 +5,15 @@ const sections = [
     title: "1. Sáng tạo số cùng Di Sản",
     text: "mô tả",
     image: "images/logo.png",
-    website: "https://example.com",
     pdf: "docs/den-xa-tac.pdf"
+    pdfText: "Xem ngay",
   },
   {
     id: "2",
     title: "2. Bộ học liệu số - Quảng Ninh trong mắt em",
     text: "mô tả",
     image: "images/logo.png",
-    website: "https://example.com",
-    pdf: "docs/records.pdf"
+    videoText: "Xem ngay",
   },
   {
     id: "3",
@@ -22,6 +21,7 @@ const sections = [
     text: "mô tả",
     image: "images/logo.png",
     website: "https://heyzine.com/flip-book/a9cba77ad6.html",
+    websiteText: "Đọc ngay",
   }
 ];
 
