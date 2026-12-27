@@ -40,7 +40,7 @@ sections.forEach(s => {
         <div class="links">
           ${s.website ? `<a href="${s.website}" target="_blank" rel="noopener">${s.websiteText || "Website"}</a>` : ""}
           ${s.pdf ? `<a href="${s.pdf}" target="_blank" rel="noopener">${s.pdfText || "PDF"}</a>` : ""}
-          <a href="videos.html?s=${s.id}">${s.videoText || "Video"}</a>
+          ${s.videoText ? `<a href="videos.html?s=${s.id}">${s.videoText}</a>` : ""}
         </div>
       </div>
     </section>`);
