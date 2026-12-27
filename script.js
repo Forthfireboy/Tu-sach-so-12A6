@@ -63,3 +63,15 @@ document.addEventListener("click", e => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Grow each section when it scrolls into view
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const watcher = new IntersectionObserver(
+    entries => entries.forEach(e => e.target.classList.toggle("shown", e.isIntersecting)),
+    { threshold: 0.15 }
+  );
+  document.querySelectorAll(".card").forEach(card => {
+    card.classList.add("grow");
+    watcher.observe(card);
+  });
+}
