@@ -26,7 +26,7 @@ a { color: var(--accent); }
 .brand img { height: 72px; width: auto; border-radius: 8px; }
 .dropdown { position: relative; }
 .menu-btn {
-  min-width: 10rem; padding: 0.6rem 1rem; cursor: pointer;
+  padding: 0.6rem 1rem; cursor: pointer;
   font: inherit; font-weight: 600; color: var(--text);
   background: var(--bg); border: 2px solid var(--accent);
 }
