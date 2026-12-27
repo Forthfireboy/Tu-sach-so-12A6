@@ -60,11 +60,12 @@ main, footer { max-width: var(--width); margin: 0 auto; padding: 2rem 1rem; }
 
 .card + .card { position: relative; }
 .card + .card::before {
-  content: ""; position: absolute; left: 1; right: 1; top: -1rem;
+  content: ""; position: absolute; left: 0; right: 0; top: -1rem;
   height: 2px; background: var(--theme);
 }
 
 footer { border-top: 4px solid var(--theme); color: var(--muted); font-size: 0.9rem; }
+footer { max-width: none; padding-inline: max(1rem, (100% - var(--width)) / 2); }
 
 @media (max-width: 640px) {
   .card { grid-template-columns: 1fr; gap: 1rem; padding: 1.25rem; }
