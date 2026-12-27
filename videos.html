@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video - Tủ sách số 12A6</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="video-page">
+  <header class="nav">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="Trang chủ"></a>
+    <a href="index.html">← Quay lại</a>
+  </header>
+
+  <div class="theater">
+    <ul id="list"></ul>
+    <div class="stage">
+      <video id="player" controls playsinline preload="metadata"></video>
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <script src="videos.js"></script>
+  <script>
+    const list = document.getElementById("list");
+    const player = document.getElementById("player");
+    const message = document.getElementById("message");
+    const items = videos[new URLSearchParams(location.search).get("s")] || [];
+
+    function show(i) {
+      message.textContent = "";
+      player.src = items[i].file;
+      list.querySelectorAll("button").forEach((b, n) => b.classList.toggle("active", n === i));
+    }
+
+    items.forEach((v, i) => {
+      const b = document.createElement("button");
+      b.textContent = v.title;
+      b.addEventListener("click", () => { show(i); player.play().catch(() => {}); });
+      list.appendChild(document.createElement("li")).appendChild(b);
+    });
+
+    player.addEventListener("error", () => {
+      message.textContent = "Không phát được video này. Hãy kiểm tra tên tệp hoặc chuyển sang MP4 (H.264).";
+    });
+
+    if (items.length) show(0);
+    else { player.hidden = true; message.textContent = "Chưa có video."; }
+  </script>
+</body>
+</html>

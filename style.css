@@ -71,3 +71,23 @@ footer { max-width: none; padding-inline: max(1rem, (100% - var(--width)) / 2); 
   .card { grid-template-columns: 1fr; gap: 1rem; padding: 1.25rem; }
   .card:nth-child(even) img { order: 0; }
 }
+
+/* Video page */
+.video-page { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+.theater { flex: 1; min-height: 0; display: grid; grid-template-columns: 280px 1fr; grid-template-rows: minmax(0, 1fr); }
+#list { list-style: none; overflow-y: auto; border-right: 2px solid var(--theme); padding: 0.75rem; }
+#list button {
+  width: 100%; text-align: left; font: inherit; color: var(--text); cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 8px;
+  padding: 0.75rem; margin-bottom: 0.5rem;
+}
+#list button.active { background: var(--theme); border-color: var(--accent); }
+.stage { display: flex; flex-direction: column; padding: 1rem; min-width: 0; min-height: 0; }
+#player { flex: 1; min-height: 0; width: 100%; background: #000; }
+#player[hidden] { display: none; }
+
+@media (max-width: 640px) {
+  .theater { grid-template-columns: 1fr; grid-template-rows: 45% minmax(0, 1fr); }
+  .stage { order: -1; padding: 0.5rem; }
+  #list { border-right: 0; }
+}
