@@ -54,4 +54,12 @@ menu.addEventListener("click", () => {
   button.setAttribute("aria-expanded", "false");
 });
 
+// Tapping or clicking elsewhere closes the menu
+document.addEventListener("click", e => {
+  if (!e.target.closest(".dropdown")) {
+    menu.classList.remove("open");
+    button.setAttribute("aria-expanded", "false");
+  }
+});
+
 document.getElementById("year").textContent = new Date().getFullYear();
