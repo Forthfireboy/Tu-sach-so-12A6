@@ -21,8 +21,7 @@ const sections = [
     title: "3. E-Book Sáng tác",
     text: "mô tả",
     image: "images/logo.png",
-    website: "https://example.com",
-    pdf: "docs/reports.pdf"
+    website: "https://heyzine.com/flip-book/a9cba77ad6.html",
   }
 ];
 
