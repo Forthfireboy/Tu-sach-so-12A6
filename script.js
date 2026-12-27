@@ -38,9 +38,9 @@ sections.forEach(s => {
         <h2>${s.title}</h2>
         <p>${s.text}</p>
         <div class="links">
-          ${s.website ? `<a href="${s.website}" target="_blank" rel="noopener">Website</a>` : ""}
-          ${s.pdf ? `<a href="${s.pdf}" target="_blank" rel="noopener">PDF</a>` : ""}
-          <a href="videos.html?s=${s.id}">Video</a>
+          ${s.website ? `<a href="${s.website}" target="_blank" rel="noopener">${s.websiteText || "Website"}</a>` : ""}
+          ${s.pdf ? `<a href="${s.pdf}" target="_blank" rel="noopener">${s.pdfText || "PDF"}</a>` : ""}
+          <a href="videos.html?s=${s.id}">${s.videoText || "Video"}</a>
         </div>
       </div>
     </section>`);
