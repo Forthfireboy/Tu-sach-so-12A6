@@ -5,7 +5,7 @@ const sections = [
     title: "1. Sáng tạo số cùng Di Sản",
     text: "mô tả",
     image: "images/logo.png",
-    pdf: "docs/den-xa-tac.pdf"
+    pdf: "docs/den-xa-tac.pdf",
     pdfText: "Xem ngay",
   },
   {
