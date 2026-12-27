@@ -4,7 +4,7 @@ const sections = [
     id: "1",
     title: "2.1",
     text: "mô tả",
-    image: "images/dashboard.svg",
+    image: "images/logo.png",
     website: "https://example.com",
     pdf: "docs/dashboard.pdf"
   },
@@ -12,7 +12,7 @@ const sections = [
     id: "2",
     title: "2.2",
     text: "mô tả",
-    image: "images/records.svg",
+    image: "images/logo.png",
     website: "https://example.com",
     pdf: "docs/records.pdf"
   },
@@ -20,7 +20,7 @@ const sections = [
     id: "3",
     title: "2.3",
     text: "mô tả",
-    image: "images/reports.svg",
+    image: "images/logo.png",
     website: "https://example.com",
     pdf: "docs/reports.pdf"
   }
