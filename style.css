@@ -23,7 +23,7 @@ a { color: var(--accent); }
   padding: 0.8rem max(1rem, (100% - var(--width)) / 2);
 }
 .brand { display: flex; align-items: center; gap: 0.25rem;  margin-right: 0.75rem; min-width: 0; color: var(--text); text-decoration: none; }
-.brand h1 { font-size: clamp(1rem, 4vw, 1.75rem); line-height: 1.2; }
+.brand h1 { font-size: clamp(1rem, 4vw, 1.75rem); margin-left: -0.4rem; line-height: 1.2; }
 .brand img { height: 72px; width: auto; flex-shrink: 0; border-radius: 8px; }
 .dropdown { position: relative; }
 .menu-btn {
