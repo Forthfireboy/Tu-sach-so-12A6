@@ -55,8 +55,8 @@ main, footer { max-width: var(--width); margin: 0 auto; padding: 2rem 1rem; }
 .links a { border: 1px solid var(--accent); border-radius: 6px; padding: 0.4rem 1rem; text-decoration: none; }
 .links a:hover { background: var(--theme); color: var(--text); }
 
-.menu-btn, .links a { box-shadow: 0 3px 8px rgba(74, 40, 10, 0.15); transition: scale 0.15s; }
-.menu-btn:hover, .links a:hover { scale: 0.95; }
+.links a { box-shadow: 0 3px 8px rgba(74, 40, 10, 0.15); transition: scale 0.15s; }
+.links a:hover { scale: 0.95; }
 
 footer { border-top: 4px solid var(--theme); color: var(--muted); font-size: 0.9rem; }
 
