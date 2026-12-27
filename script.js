@@ -2,7 +2,7 @@
 const sections = [
   {
     id: "1",
-    title: "2.1",
+    title: "1.Sáng tạo số cùng Di Sản",
     text: "mô tả",
     image: "images/logo.png",
     website: "https://example.com",
@@ -10,7 +10,7 @@ const sections = [
   },
   {
     id: "2",
-    title: "2.2",
+    title: "2.Bộ học liệu số - Quảng Ninh trong mắt em",
     text: "mô tả",
     image: "images/logo.png",
     website: "https://example.com",
@@ -18,7 +18,7 @@ const sections = [
   },
   {
     id: "3",
-    title: "2.3",
+    title: "3.E-Book Sáng tác",
     text: "mô tả",
     image: "images/logo.png",
     website: "https://example.com",
