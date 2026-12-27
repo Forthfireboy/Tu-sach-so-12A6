@@ -44,7 +44,8 @@ main, footer { max-width: var(--width); margin: 0 auto; padding: 2rem 1rem; }
 
 .card {
   display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;
-  padding: 2rem 0; border-top: 1px solid var(--line);
+  padding: 2rem; margin-bottom: 2rem;
+  background: #fff; border-radius: 16px; box-shadow: 0 6px 20px rgba(74, 40, 10, 0.1);
   scroll-margin-top: 6rem;
 }
 .card:nth-child(even) img { order: 2; }
@@ -54,9 +55,12 @@ main, footer { max-width: var(--width); margin: 0 auto; padding: 2rem 1rem; }
 .links a { border: 1px solid var(--accent); border-radius: 6px; padding: 0.4rem 1rem; text-decoration: none; }
 .links a:hover { background: var(--theme); color: var(--text); }
 
+.menu-btn, .links a { box-shadow: 0 3px 8px rgba(74, 40, 10, 0.15); transition: scale 0.15s; }
+.menu-btn:hover, .links a:hover { scale: 0.95; }
+
 footer { border-top: 4px solid var(--theme); color: var(--muted); font-size: 0.9rem; }
 
 @media (max-width: 640px) {
-  .card { grid-template-columns: 1fr; gap: 1rem; }
+  .card { grid-template-columns: 1fr; gap: 1rem; padding: 1.25rem; }
   .card:nth-child(even) img { order: 0; }
 }
