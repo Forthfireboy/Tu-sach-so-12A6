@@ -1,25 +1,25 @@
 // Edit your content here. Add or remove a block to add or remove a section.
 const sections = [
   {
-    id: "dashboard",
-    title: "Dashboard",
-    text: "See the system's status and key figures at a glance.",
+    id: "1",
+    title: "2.1",
+    text: "mô tả",
     image: "images/dashboard.svg",
     website: "https://example.com",
     pdf: "docs/dashboard.pdf"
   },
   {
-    id: "records",
-    title: "Records",
-    text: "Add, search and update the information the system stores.",
+    id: "2",
+    title: "2.2",
+    text: "mô tả",
     image: "images/records.svg",
     website: "https://example.com",
     pdf: "docs/records.pdf"
   },
   {
-    id: "reports",
-    title: "Reports",
-    text: "Create summaries to review or share with your team.",
+    id: "3",
+    title: "2.3",
+    text: "mô tả",
     image: "images/reports.svg",
     website: "https://example.com",
     pdf: "docs/reports.pdf"
@@ -39,8 +39,8 @@ sections.forEach(s => {
         <h2>${s.title}</h2>
         <p>${s.text}</p>
         <div class="links">
-          ${s.website ? `<a href="${s.website}" target="_blank" rel="noopener">Visit website</a>` : ""}
-          ${s.pdf ? `<a href="${s.pdf}" target="_blank" rel="noopener">Open PDF</a>` : ""}
+          ${s.website ? `<a href="${s.website}" target="_blank" rel="noopener">Website</a>` : ""}
+          ${s.pdf ? `<a href="${s.pdf}" target="_blank" rel="noopener">PDF</a>` : ""}
         </div>
       </div>
     </section>`);
