@@ -6,7 +6,7 @@ const sections = [
     text: "mô tả",
     image: "images/logo.png",
     website: "https://example.com",
-    pdf: "docs/dashboard.pdf"
+    pdf: "docs/den-xa-tac.pdf"
   },
   {
     id: "2",
